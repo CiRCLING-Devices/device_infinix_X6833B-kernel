@@ -166,12 +166,13 @@ fs3xxx_haptic.ko
 nfc_i2c.ko
 transsion_resmonitor.ko
 transsion_tranlog.ko
+tran_perf_util.ko
 pnpmgr.ko
 tran_fre.ko
-look_around.ko
-shrink_slabd.ko
 lzo.ko
 lzo-rle.ko
-tran_perf_util.ko
 atomic_info.ko
 tnek.ko
+look_around.ko
+shrink_slabd.ko
+trans_sched.ko

@@ -34,8 +34,6 @@ alias of:N*T*Cmediatek,mt6360-charger-cooler charger_cooling
 alias of:N*T*Cmediatek,mt6360-charger-coolerC* charger_cooling
 alias of:N*T*Cmediatek,mt6375-charger-cooler charger_cooling
 alias of:N*T*Cmediatek,mt6375-charger-coolerC* charger_cooling
-alias of:N*T*Cfocaltech,fts transsion_touch
-alias of:N*T*Cfocaltech,ftsC* transsion_touch
 alias of:N*T*Cmediatek,mtk-bp-thl mtk_bp_thl
 alias of:N*T*Cmediatek,mtk-bp-thlC* mtk_bp_thl
 alias of:N*T*Cmediatek,cpu-power-throttling mtk_cpu_power_throttling
